@@ -1,0 +1,112 @@
+    :root {
+    --primary: #6366f1;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    }
+
+    body {
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: var(--text);
+    }
+
+    .timer-card {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+    }
+
+    .time-screen {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    font-variant-numeric: tabular-nums; /* Évite que les chiffres sautent */
+    color: var(--primary);
+    }
+
+    .panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    }
+
+    .controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+    }
+
+    .panel p {
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.2s;
+    font-weight: 500;
+    margin: 0;
+    }
+
+    /* Style spécifique pour chaque action */
+    .panel p:hover { background: #f1f5f9; }
+    .start-btn { color: #10b981; border: 1px solid #10b981; }
+    .stop-btn { color: #ef4444; border: 1px solid #ef4444; }
+    .restart-btn { color: #64748b; border: 1px solid #64748b; }
+
+    form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 1rem;
+    }
+
+    input {
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    }
+
+    input:focus { border-color: var(--primary); }
+
+    button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    }
+
+    .hint {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    }
+
+    /* Popup Overlay */
+    .popup-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    }
+
+    .popup-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.2);
+    }
